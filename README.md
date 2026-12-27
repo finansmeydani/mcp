@@ -1,3 +1,36 @@
+# Finans Meydanı MCP bağlayıcısı
+
+[English below](#finans-meydanı-mcp-connector)
+
+Finans Meydanı bağlayıcısını ChatGPT ya da Claude'a https://api.finansmeydani.com/mcp adresiyle eklediğinizde asistan
+Türkiye'nin resmî ekonomi rakamlarını kaynağı ve açıklanma tarihiyle verir, Finans Meydanı'nın hesaplayıcılarını
+çalıştırır ve veri takvimini okur. Bağlayıcı ücretsizdir ve hesap açmadan çalışır. Kurulacak bir şey yoktur.
+
+## Bağlayıcı ne yapar?
+
+- **Rakamlar:** TÜİK, TCMB, Hazine ve diğer kamu kurumlarının açıkladığı rakamları değeri, dönemi, açıklanma tarihi ve
+  kaynak kurumuyla verir: enflasyon, politika faizi, TCMB kurları, işsizlik, cari denge, konut fiyatları, asgari ücret
+  ve yüzlercesi.
+- **Hesaplayıcılar:** brütten nete ve netten brüte maaş, kıdem ve ihbar tazminatı, kredi, kira artışı, motorlu taşıtlar
+  vergisi, memur ve emekli zammı gibi hesapları yürürlükteki oran ve tutarlarla yapar; sonuç sitedeki hesaplayıcınınkiyle
+  aynıdır.
+- **Takvim:** sıradaki veri açıklamalarını ve vergi ödeme günlerini verir.
+- **Birleştirme:** iki ya da daha çok seriyi birleştirir (fark, oran, yıllık değişim, ilk dönem = 100, bugünkü fiyatlar,
+  dolar karşılığı) ve grafiğini sohbette gösterir.
+
+Her yanıt, rakamın Finans Meydanı'ndaki sayfasının adresini taşır; rakamı o sayfada ve kaynağında denetleyebilirsiniz.
+Anlık piyasa fiyatı akışı ve yatırım tavsiyesi bağlayıcının kapsamında yoktur.
+
+## Nasıl eklenir?
+
+- **Claude:** Özelleştir (Customize) → Bağlayıcılar (Connectors). Dizinde Finans Meydanı'nı ekleyin ya da "Özel bağlayıcı
+  ekle" ile https://api.finansmeydani.com/mcp adresini girin; istemci kimliği ya da anahtar girmeyin.
+- **ChatGPT:** uygulama dizininde (Plugins) Finans Meydanı'nı arayıp yükleyin.
+
+Adım adım anlatım: [finansmeydani.com/asistan-baglayicisi](https://finansmeydani.com/asistan-baglayicisi)
+
+---
+
 # Finans Meydanı MCP connector
 
 Finans Meydanı ([finansmeydani.com](https://finansmeydani.com)) answers questions about Türkiye's official
